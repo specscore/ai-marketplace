@@ -1,7 +1,7 @@
 {
   "name": "specscore",
   "interface": {
-    "displayName": "SpecScore"
+    "displayName": "SpecsCore"
   },
   "plugins": [
     {

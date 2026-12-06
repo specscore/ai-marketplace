@@ -1,7 +1,7 @@
 {
   "name": "specscore",
   "owner": {
-    "name": "SpecScore"
+    "name": "SpecsCore"
   },
   "plugins": [
     {
@@ -10,7 +10,7 @@
         "source": "github",
         "repo": "specscore/ai-plugin-specscore"
       },
-      "description": "SpecScore CLI plugin: skills that teach AI agents how to use the specscore CLI for spec navigation, linting, and lifecycle operations."
+      "description": "SpecsCore CLI plugin: skills that teach AI agents how to use the specscore CLI for spec navigation, linting, and lifecycle operations."
     },
     {
       "name": "specstudio",
@@ -18,7 +18,7 @@
         "source": "github",
         "repo": "specscore/specstudio-skills"
       },
-      "description": "SpecScore Studio — AI skills for spec-driven development: specify, plan, build, verify, review, ship. Turns vague ideas into lint-clean SpecScore artifacts and gates implementation on approval."
+      "description": "SpecsCore Studio — AI skills for spec-driven development: specify, plan, build, verify, review, ship. Turns vague ideas into lint-clean SpecsCore artifacts and gates implementation on approval."
     }
   ]
 }
