@@ -1,8 +1,8 @@
 # SpecsCore AI Marketplace
 
-Marketplace for first-party AI plugins aligned with the [SpecsCore](https://specscore.md) standard and [SpecsCore Studio](https://specscore.studio). Claude Code and Codex consume this marketplace directly; the individual plugins also install into Gemini CLI, GitHub Copilot CLI, and Cursor (see [Other agents](#other-agents)).
+Marketplace for first-party AI plugins aligned with the [SpecsCore](https://specscore.org) standard and [SpecsCore Studio](https://specscore.studio). Claude Code and Codex consume this marketplace directly; the individual plugins also install into Gemini CLI, GitHub Copilot CLI, and Cursor (see [Other agents](#other-agents)).
 
-> **Plugins vs CLIs.** This marketplace indexes AI-agent **plugins** — skill bundles that teach agents how to use the SpecsCore CLI and the SpecsCore Studio workflow. The CLI binaries themselves are separate; see [`specscore.md/install`](https://specscore.md/install) for the install matrix.
+> **Plugins vs CLIs.** This marketplace indexes AI-agent **plugins** — skill bundles that teach agents how to use the SpecsCore CLI and the SpecsCore Studio workflow. The CLI binaries themselves are separate; see [`specscore.org/install`](https://specscore.org/install) for the install matrix.
 
 ## Install
 
@@ -66,7 +66,7 @@ The web editor counterpart of SpecsCore Studio lives at [`specscore.studio`](htt
 
 ## Why a separate marketplace
 
-This marketplace is the canonical home for first-party SpecsCore plugins — symmetric with [`specscore.md`](https://specscore.md) (the standard) and [`specscore.studio`](https://specscore.studio) (the editor). Hosting under `@specscore` keeps the brand stack consistent: SpecsCore-aligned tooling lives at the SpecsCore namespace.
+This marketplace is the canonical home for first-party SpecsCore plugins — symmetric with [`specscore.org`](https://specscore.org) (the standard) and [`specscore.studio`](https://specscore.studio) (the editor). Hosting under `@specscore` keeps the brand stack consistent: SpecsCore-aligned tooling lives at the SpecsCore namespace.
 
 The broader [`sneat-co/ai-marketplace`](https://github.com/sneat-co/ai-marketplace) is a multi-project meta-index for other tooling published by the same author (Synchestra orchestrator, datatug, ingitdb). The two marketplaces are complementary; SpecsCore plugins live here.
 
